@@ -8,8 +8,8 @@ const geistMono = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: " TrueKind Landing Page Reveal Animation",
-  description: "TrueKind Landing Page Reveal Animation ",
+  title: "TrueKind Landing Page Reveal Animation",
+  description: "TrueKind Landing Page Reveal Animation",
 };
 
 export default function RootLayout({
